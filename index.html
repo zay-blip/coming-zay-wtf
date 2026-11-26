@@ -1,72 +1,20 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Coming soon</title>
-  <style>
-    :root { color-scheme: dark; }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      min-height: 100vh;
-      display: grid;
-      place-items: center;
-      font-family: Georgia, "Times New Roman", serif;
-      background:
-        linear-gradient(180deg, rgba(10,14,28,.72), rgba(10,14,28,.88)),
-        repeating-linear-gradient(
-          180deg,
-          #b22234 0 7.69%,
-          #fff 7.69% 15.38%
-        );
-      color: #f5f7ff;
-      text-align: center;
-      padding: 2rem;
-    }
-    .card {
-      max-width: 28rem;
-      padding: 2.5rem 2rem;
-      border: 1px solid rgba(255,255,255,.18);
-      border-radius: 1.25rem;
-      background: rgba(8,12,24,.78);
-      backdrop-filter: blur(8px);
-      box-shadow: 0 20px 60px rgba(0,0,0,.35);
-    }
-    .flag {
-      font-size: 2.5rem;
-      line-height: 1;
-      margin-bottom: .75rem;
-    }
-    h1 {
-      font-size: clamp(1.8rem, 5vw, 2.4rem);
-      font-weight: 700;
-      letter-spacing: .04em;
-      margin-bottom: .6rem;
-    }
-    p {
-      font-family: system-ui, -apple-system, sans-serif;
-      font-size: .95rem;
-      opacity: .82;
-      line-height: 1.45;
-    }
-    .domain {
-      margin-top: 1.25rem;
-      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-      font-size: .8rem;
-      opacity: .55;
-      letter-spacing: .02em;
-    }
-  </style>
-</head>
-<body>
-  <main class="card">
-    <div class="flag" aria-hidden="true">🇺🇸</div>
-    <h1>Coming soon</h1>
-    <p>Something’s cooking. Check back.</p>
-    <div class="domain" id="host"></div>
-  </main>
-  <script>
-    document.getElementById('host').textContent = location.hostname || '';
-  </script>
-</body>
-</html>
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101c16"><title>The Big Green Street Machine · Zay</title>
+<style>
+*{box-sizing:border-box}html{color-scheme:dark}body{margin:0;background:#101c16;color:#f4f2df;font:16px/1.5 'Segoe UI',sans-serif}main,header{width:min(1480px,94%);margin:auto}header{display:flex;align-items:center;justify-content:space-between;padding:16px 0;border-bottom:1px solid #496052}.brand{font-weight:900;letter-spacing:.11em}.brand span{color:#b4da69}.tag{font:14px ui-monospace,monospace;color:#cbd1c8}h1{font:600 clamp(32px,4.4vw,72px)/1.06 Georgia,serif;letter-spacing:-.045em;margin:24px 0 18px}.layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(225px,21%);gap:28px}figure{margin:0}figure a{display:block;background:#09100c}img{width:100%;height:auto;display:block}aside{border-top:3px solid #b4da69;padding-top:12px}h2{font:500 clamp(25px,2.4vw,40px)/1.08 Georgia,serif;margin:12px 0}.caption{color:#ced8ce;margin:0 0 20px}.count{font:14px ui-monospace,monospace;color:#b4da69}nav{display:grid;border-top:1px solid #476051}button,a{font:inherit}button{cursor:pointer;color:inherit}nav button{border:0;border-bottom:1px solid #415348;text-align:left;padding:10px;background:transparent}nav button[aria-current=true]{color:#d1ee99;background:#253d2d;box-shadow:inset 3px 0 #b4da69}.bar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:12px 0 22px}.controls{display:flex;gap:8px}.controls button,.orig{background:transparent;color:inherit;border:1px solid #617869;border-radius:4px;padding:6px 12px;text-decoration:none}.controls button:disabled{opacity:.35;cursor:default}button:hover:enabled,.orig:hover{background:#304535}:focus-visible{outline:3px solid #d8f58f;outline-offset:3px}.note{color:#afbdaf;font-size:14px;border-top:1px solid #415348;padding:12px 0;margin:0}.label{display:block;margin-top:6px;color:#aebeb0;font-size:14px}@media(max-width:850px){.layout{grid-template-columns:1fr;gap:0}aside{padding:12px 0 18px}nav{grid-template-columns:1fr 1fr}.tag{font-size:12px}.bar{margin-bottom:14px}}@media(max-height:600px) and (min-width:851px){figure img{max-height:65vh;object-fit:contain}h1{font-size:34px;margin:10px 0}header{padding:6px 0}}
+</style></head><body><header><div class="brand">ZAY<span>.WTF</span></div><div class="tag">Georgia / Road maintenance</div></header><main><h1>The Big Green Street Machine</h1><div class="layout"><figure><a id="imageLink" href="machine.jpg" target="_blank" rel="noopener" aria-label="Open full-resolution artwork"><img id="plate" src="machine.jpg" alt="Annotated side view of the proposed green road machine"></a><figcaption class="bar"><a class="orig" id="original" href="machine.jpg" target="_blank" rel="noopener">View original</a><div class="controls"><button id="prev">Previous</button><button id="next">Next</button></div></figcaption></figure><aside><div aria-live="polite"><span class="count" id="counter"></span><h2 id="title">The machine</h2><p class="caption" id="caption"></p></div><nav aria-label="Presentation chapters"></nav></aside></div><p class="note">Concept presentation. Performance and cost figures in the artwork are project estimates awaiting field validation.</p></main>
+<script>
+const slides=[
+['machine','The machine','Follow the proposed machine from front to back, from the scraper and sorting deck to the finishing roller.','Annotated side view of the Big Green Street Machine showing the scraper, elevator, screen, spray bars and roller.'],
+['roads','The road problem','Recurring grading and replacement gravel are the two maintenance costs this concept aims to reduce on Georgia’s unpaved roads.','Four panels compare unpaved roads, county grading, aggregate loss and the proposed finished road.'],
+['roadbed','Inside the roadbed','Read the cross-section from the red clay upward. The proposal places coarse rock over sand, then adds progressively finer stone toward the surface.','Cutaway showing native red clay, sand, large rocks, medium rocks and a small-gravel surface.'],
+['fuel','Georgia-grown fuel','Cottonseed, forestry byproducts, culled peanuts and corn oil are the four local feedstocks considered in the fuel proposal.','Georgia cotton, pine, peanut and corn byproducts illustrated as potential fuel sources.']
+];
+const el=id=>document.getElementById(id);
+const nav=document.querySelector('nav');
+slides.forEach(([id,title])=>{const b=document.createElement('button');b.textContent=title;b.onclick=()=>location.hash=id;nav.append(b)});
+let index=0;
+function show(){const found=slides.findIndex(s=>s[0]===location.hash.slice(1));index=Math.max(0,found);const [id,title,caption,alt]=slides[index];const src=id+'.jpg';el('plate').src=src;el('plate').alt=alt;el('imageLink').href=el('original').href=src;el('counter').textContent='Slide '+(index+1)+' of '+slides.length;el('title').textContent=title;el('caption').textContent=caption;el('prev').disabled=index===0;el('next').disabled=index===slides.length-1;[...nav.children].forEach((b,i)=>b.setAttribute('aria-current',String(i===index)))}
+function move(d){if(slides[index+d])location.hash=slides[index+d][0]}
+el('prev').onclick=()=>move(-1);el('next').onclick=()=>move(1);onhashchange=show;document.addEventListener('keydown',e=>{if(e.altKey||e.ctrlKey||e.metaKey)return;if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();move(e.key==='ArrowLeft'?-1:1)}});show();
+</script></body></html>
